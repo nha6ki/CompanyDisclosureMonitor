@@ -9740,52 +9740,52 @@
       "period": "FY2027Q3",
       "end": "2026-10-25",
       "releaseDate": "2026-11-17",
-      "reportDate": "",
+      "reportDate": "2026-12-09",
       "candidates": [],
       "accession": "0001045810-26-000088",
       "filing": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
       "sha": "d954ba76d916400abb4ff133fcc4984dc125c8172b6947b673e01959a8a5b9e7",
-      "quarterly": "",
-      "quarterlyAccession": "",
-      "quarterlySha": "",
-      "form": "",
+      "quarterly": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "quarterlyAccession": "0001045810-26-000101",
+      "quarterlySha": "f9c0e5eec2a145d18fb8a8ed49c6ce97b51101c8a56f61be200b88a203264132",
+      "form": "10-Q",
       "facts": [
         {
           "metric": "Revenue",
           "summaryRow": "Revenue",
           "unit": "USD millions",
           "value": "115844",
-          "detail": null,
+          "detail": "115844",
           "detailUnit": "USD millions",
-          "row": "Revenue",
+          "row": "us-gaap:Revenues · c-3 · 2026-07-27 – 2026-10-25",
           "column": "2026-10-25",
-          "status": "照合待ち",
-          "reason": "同じ期末の10-Qまたは10-Kを待っています"
+          "status": "一致",
+          "reason": ""
         },
         {
           "metric": "Diluted earnings per share",
           "summaryRow": "Diluted earnings per share",
           "unit": "USD/share",
           "value": "2.70",
-          "detail": null,
+          "detail": "2.70",
           "detailUnit": "USD/share",
-          "row": "Diluted earnings per share",
+          "row": "us-gaap:EarningsPerShareDiluted · c-3 · 2026-07-27 – 2026-10-25",
           "column": "2026-10-25",
-          "status": "照合待ち",
-          "reason": "同じ期末の10-Qまたは10-Kを待っています"
+          "status": "一致",
+          "reason": ""
         },
         {
           "metric": "Operating income",
           "summaryRow": "Operating income",
           "unit": "USD millions",
           "value": "77520",
-          "detail": null,
+          "detail": "77520",
           "detailUnit": "USD millions",
-          "row": "",
+          "row": "us-gaap:OperatingIncomeLoss · 2026-07-27 – 2026-10-25",
           "column": "2026-10-25",
-          "status": "照合待ち",
-          "reason": "同じ期末の10-Qまたは10-Kを待っています"
+          "status": "一致",
+          "reason": ""
         }
       ],
       "financials": {
@@ -9857,7 +9857,101 @@
             ]
           }
         },
-        "report": {}
+        "report": {
+          "operating": {
+            "value": 77520,
+            "method": "direct",
+            "sources": [
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+                "row": "Operating income",
+                "column": "2026-07-27 – 2026-10-25",
+                "value": 77520,
+                "tag": "us-gaap:OperatingIncomeLoss",
+                "anchor": "f-54",
+                "form": "10-Q"
+              }
+            ]
+          },
+          "cash": {
+            "value": 48254,
+            "method": "difference",
+            "sources": [
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+                "row": "Net cash provided by operating activities",
+                "column": "2026-01-26 – 2026-10-25",
+                "value": 122675,
+                "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+                "anchor": "f-332",
+                "form": "10-Q"
+              },
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+                "row": "Net cash provided by operating activities",
+                "column": "2026-01-26 – 2026-07-26",
+                "value": 74421,
+                "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+                "anchor": "f-324",
+                "form": "10-Q"
+              }
+            ]
+          },
+          "capex": {
+            "value": 4422,
+            "method": "difference",
+            "sources": [
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+                "row": "Purchases related to property and equipment and intangible assets",
+                "column": "2026-01-26 – 2026-10-25",
+                "value": 8856,
+                "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+                "anchor": "f-342",
+                "form": "10-Q"
+              },
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+                "row": "Purchases related to property and equipment and intangible assets",
+                "column": "2026-01-26 – 2026-07-26",
+                "value": 4434,
+                "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+                "anchor": "f-334",
+                "form": "10-Q"
+              }
+            ]
+          },
+          "revenue": {
+            "value": 115844,
+            "method": "direct",
+            "sources": [
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+                "row": "Revenue",
+                "column": "2026-07-27 – 2026-10-25",
+                "value": 115844,
+                "tag": "us-gaap:Revenues",
+                "anchor": "f-30",
+                "form": "10-Q"
+              }
+            ]
+          },
+          "priorRevenue": {
+            "value": 57006,
+            "method": "direct",
+            "sources": [
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+                "row": "Revenue",
+                "column": "2025-07-28 – 2025-10-26",
+                "value": 57006,
+                "tag": "us-gaap:Revenues",
+                "anchor": "f-31",
+                "form": "10-Q"
+              }
+            ]
+          }
+        }
       }
     }
   ],

@@ -156,6 +156,15 @@
         "8.01"
       ],
       "sections": {}
+    },
+    "0001628280-26-077948": {
+      "date": "2026-12-08",
+      "form": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+      "items": [
+        "5.02"
+      ],
+      "sections": {}
     }
   },
   "MSFT": {
@@ -205,6 +214,15 @@
       "items": [
         "7.01",
         "9.01"
+      ],
+      "sections": {}
+    },
+    "0001193125-26-492053": {
+      "date": "2026-12-09",
+      "form": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+      "items": [
+        "5.07"
       ],
       "sections": {}
     }
@@ -258,6 +276,15 @@
         "9.01"
       ],
       "sections": {}
+    },
+    "0001045810-26-000100": {
+      "date": "2026-12-09",
+      "form": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "items": [
+        "5.02"
+      ],
+      "sections": {}
     }
   },
   "TSLA": {
@@ -299,6 +326,15 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
       "items": [
         "5.07"
+      ],
+      "sections": {}
+    },
+    "0001628280-26-077532": {
+      "date": "2026-12-07",
+      "form": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+      "items": [
+        "8.01"
       ],
       "sections": {}
     }
